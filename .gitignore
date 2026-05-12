@@ -1,0 +1,29 @@
+# Build output
+dist/
+build/
+
+# Bundled FFmpeg (large binary, don't commit)
+ffmpeg/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# PyInstaller temp
+*.spec.bak
